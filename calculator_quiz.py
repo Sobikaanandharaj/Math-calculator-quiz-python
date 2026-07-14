@@ -9,7 +9,7 @@ print()
 op=["+","-","*","/","%"]
 stime=time.time()
 for i in range(1,50):
-    if time.time()-stime>=20:
+    if time.time()-stime>=30:
         print("Time's Up!!")
         print("Your 30sec Are over")
         break
